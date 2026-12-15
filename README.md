@@ -2,7 +2,7 @@
 
 Final-year CSE student at Daffodil International University, Dhaka (graduating December 2026). I build machine learning models that detect network attacks, including ones they haven't seen before.
 
-**Resume and CV:** [Resume (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_Resume.pdf) | [ATS resume](https://zer0rjr.github.io/files/Md_Jihadul_Islam_Resume_ATS.pdf) | [CV](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV.pdf) | [Europass CV](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV_Europass.pdf) | [Video resume](https://zer0rjr.github.io/resume.html)
+**Resume and CV:** [Resume (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_Resume.pdf) | [ATS CV (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV_ATS.pdf) | [Europass CV (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV_Europass.pdf) | [Video resume](https://zer0rjr.github.io/resume.html#video)
 
 **Portfolio:** [zer0rjr.github.io](https://zer0rjr.github.io)  
 **LinkedIn:** [linkedin.com/in/jihad1221](https://www.linkedin.com/in/jihad1221)  
