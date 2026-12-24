@@ -2,7 +2,7 @@
 
 Computer Science and Engineering graduate of Daffodil International University, Dhaka (B.Sc., December 2026, CGPA 3.54). I build machine learning models that detect network attacks, including ones they haven't seen before.
 
-**CV:** [Tech and IT (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV_Tech_IT.pdf) | [General (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV_General.pdf) | [Corporate (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV_Corporate.pdf) | [Europass (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV_Europass.pdf) | [Video resume](https://zer0rjr.github.io/resume.html#video)
+**Resume and CV:** [Resume (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_Resume.pdf) | [ATS CV (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV_ATS.pdf) | [Europass CV (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV_Europass.pdf) | [ATS type CV (PDF)](https://zer0rjr.github.io/files/Md_Jihadul_Islam_CV_Tech_IT.pdf) | [Video resume](https://zer0rjr.github.io/resume.html#video)
 
 **Portfolio:** [zer0rjr.github.io](https://zer0rjr.github.io)  
 **LinkedIn:** [linkedin.com/in/jihad1221](https://www.linkedin.com/in/jihad1221)  
