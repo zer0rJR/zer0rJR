@@ -16,8 +16,9 @@ Computer Science and Engineering graduate of Daffodil International University, 
 | [Balanced-TL](https://github.com/zer0rJR/intrusion-detection-transfer-learning) | Research project on transfer learning for new attack types with few labels | Mean F1 0.781 vs 0.759 for standard transfer learning |
 | [URL classifier](https://github.com/zer0rJR/url-classifier-app) | Course team project: 651,191 URLs in four classes | 0.9437 macro-F1 with XGBoost |
 | [Bus ticket system](https://github.com/zer0rJR/Bus-ticket-Management-System) | Database course team project: MySQL triggers and a Node.js API | Seat locking in the database |
+| [OSPF network lab](https://github.com/zer0rJR/cisco-ospf-network-lab) | Networking group project with Tasnim Khan Tithi: 3 routers, 3 switches and 6 PCs in Cisco Packet Tracer | 6 subnets from /27 to /30, routed by OSPF |
 
-**Tools:** Python, TensorFlow, scikit-learn, XGBoost, LightGBM, pandas, SQL, Streamlit, FastAPI
+**Tools:** Python, TensorFlow, scikit-learn, XGBoost, LightGBM, pandas, SQL, Streamlit, FastAPI, Cisco Packet Tracer
 
 **Experience:** Private tutor since January 2024, teaching maths, physics, chemistry, ICT and English to students from Class 6 to Class 12.
 
